@@ -26,7 +26,7 @@ blocks:
       prologue:
         commands:
           - echo $SEMAPHORE_WORKFLOW_ID
-          - echo $SEMAPHORE_PROJECT_NAME
+          - echo $CI_PROJECT_NAME
           - make docker-login-ci
       jobs:
         - name: "Bazel Test - arm64"
@@ -40,7 +40,7 @@ blocks:
       env_vars:
         - name: CI_KAFKA_TOPIC
           value: "ci-bazel"
-        - name: SEMAPHORE_PROJECT_NAME
+        - name: CI_PROJECT_NAME
           value: "kafka-bazel-full-test-suite"
       epilogue:
         always:
