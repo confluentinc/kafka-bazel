@@ -62,9 +62,9 @@ register_toolchains("@kafka//toolchains:java_21_toolchain_definition")
 # https://github.com/bazel-contrib/rules_jvm/blob/bf9a852622ff7bab53f8c686b20a60b4237bfbc5/repositories.bzl#L69-L74
 http_archive(
     name = "rules_java",
-    sha256 = "302bcd9592377bf9befc8e41aa97ec02df12813d47af9979e4764f3ffdcc5da8",
+    sha256 = "56715b8d2f95edb4299d6821bf9059e4a2796733ce8d4e6e8c40c704bd5437e2",
     urls = [
-        "https://github.com/bazelbuild/rules_java/releases/download/7.12.4/rules_java-7.12.4.tar.gz",
+        "https://github.com/bazelbuild/rules_java/releases/download/10.0.0/rules_java-10.0.0.tar.gz",
     ],
 )
 
