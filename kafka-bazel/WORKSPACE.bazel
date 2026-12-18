@@ -110,7 +110,7 @@ rules_jvm_external_setup()
 # https://(broken link)
 git_repository(
     name = "contrib_rules_jvm",
-    commit = "11bc584e6a9297ca3033dabee21389f74d8437d0",
+    commit = "a0f78369f49cbb9adab4c0a5927391c0d11bf516",
     remote = "https://github.com/bazel-contrib/rules_jvm.git",
 )
 
